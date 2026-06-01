@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f9fb;
+    color: #222;
+}
+
+.encabezado {
+    background-color: #7fd3d8;
+    padding: 15px;
+    text-align: center;
+}
+
+.encabezado h1 {
+    margin: 0;
+    color: #064b5c;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #064b5c;
+    font-weight: bold;
+    margin: 8px;
+}
+
+.hero {
+    text-align: center;
+    padding: 45px 20px;
+    background-color: white;
+}
+
+.hero h2 {
+    color: #064b5c;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+article {
+    background-color: white;
+    border: 2px solid #7fd3d8;
+    border-radius: 10px;
+    padding: 20px;
+    width: 280px;
+    text-align: center;
+}
+
+article h3 {
+    color: #064b5c;
+}
+
+.formulario {
+    background-color: white;
+    margin: 30px auto;
+    padding: 25px;
+    width: 80%;
+    max-width: 600px;
+    border-radius: 12px;
+    border: 2px solid #7fd3d8;
+}
+
+.formulario h2 {
+    text-align: center;
+    color: #064b5c;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+button {
+    margin-top: 18px;
+}
+
+#mensajePaciente,
+#mensajeCita {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+footer {
+    background-color: #064b5c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Diseño responsivo */
+@media (max-width: 768px) {
+    .tarjetas {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    article {
+        width: 90%;
+    }
+
+    .formulario {
+        width: 90%;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+}
